@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SafeBite helps customers verify restaurant kitchen hygiene scores, authorized inspection records, and food safety certificate validity before ordering.">
+    <title>SafeBite — Verified Restaurant Kitchen Hygiene &amp; Food Safety</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+       NAVIGATION BAR
+  ========================== -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand" aria-label="SafeBite Home">
+                <span class="brand-icon" aria-hidden="true">
+                    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 3L5.5 8.2V17.4C5.5 25.1 10.8 31.8 18 33.8C25.2 31.8 30.5 25.1 30.5 17.4V8.2L18 3Z"
+                            fill="#E23744" />
+                        <path d="M18 5.6L8 9.8V17.4C8 23.8 12.2 29.4 18 31.2C23.8 29.4 28 23.8 28 17.4V9.8L18 5.6Z"
+                            fill="#FC8019" fill-opacity="0.38" />
+                        <path d="M13 18.2L16.4 21.6L23.5 14.2" stroke="#FFFFFF" stroke-width="2.6"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </span>
+                <span class="brand-name">SafeBite</span>
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="explore.html">Explore Restaurants</a></li>
+                    <li><a href="order.html">Order Food</a></li>
+                    <li><a href="orders.html">My Orders</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="login.html" class="btn btn-outline-sm">Login</a>
+                    <a href="signup.html" class="btn btn-primary-sm">Get Started</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =========================
+         HERO SECTION
+    ========================== -->
+        <section id="home" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="eyebrow-badge">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        YOUR FOOD. YOUR SAFETY. YOUR RIGHT.
+                    </div>
+
+                    <h1 class="hero-title">
+                        Love the Food.<br>
+                        <span class="highlight-accent">Know the Kitchen.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Great taste deserves a safe kitchen. Check verified hygiene scores, inspection records and
+                        safety certifications before placing your next food order.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <a href="explore.html" class="btn btn-primary btn-lg">
+                            Explore Safe Restaurants
+                            <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <a href="how-it-works.html" class="btn btn-outline btn-lg">How It Works</a>
+                    </div>
+
+                    <ul class="trust-indicators" aria-label="Platform Trust Highlights">
+                        <li>
+                            <span class="trust-icon" aria-hidden="true">
+                                <svg viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="9" fill="#E9F7EE" />
+                                    <path d="M6.5 10.2L8.9 12.6L13.8 7.5" stroke="#24963F" stroke-width="1.8"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            Verified Inspection Records
+                        </li>
+                        <li>
+                            <span class="trust-icon" aria-hidden="true">
+                                <svg viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="9" fill="#FFF1EA" />
+                                    <path d="M6.5 10.2L8.9 12.6L13.8 7.5" stroke="#FC8019" stroke-width="1.8"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            Transparent Hygiene Scores
+                        </li>
+                        <li>
+                            <span class="trust-icon" aria-hidden="true">
+                                <svg viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="9" fill="#FDECEE" />
+                                    <path d="M6.5 10.2L8.9 12.6L13.8 7.5" stroke="#E23744" stroke-width="1.8"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            Updated Safety Status
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Hero Right Visual Composition -->
+                <div class="hero-visual" aria-label="Verified commercial kitchen hygiene preview">
+                    <div class="hero-visual-frame">
+                        <img class="hero-kitchen-photo"
+                            src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=80"
+                            alt="Clean inspected stainless steel restaurant kitchen" loading="eager">
+
+                        <div class="floating-badge-verified">
+                            <span class="verified-dot-icon" aria-hidden="true">
+                                <svg viewBox="0 0 20 20" fill="none">
+                                    <path
+                                        d="M10 2L3.5 4.7V9.8C3.5 14 6.3 17.6 10 18.8C13.7 17.6 16.5 14 16.5 9.8V4.7L10 2Z"
+                                        fill="#FFFFFF" fill-opacity="0.22" />
+                                    <path d="M7.2 10.2L9.2 12.2L13 8.2" stroke="#FFFFFF" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            <span>Verified Kitchen</span>
+                        </div>
+
+                        <div class="floating-shield-seal" aria-hidden="true">
+                            <svg viewBox="0 0 56 56" fill="none">
+                                <circle cx="28" cy="28" r="28" fill="#E23744" />
+                                <path
+                                    d="M28 11L15 16.5V26.2C15 34.4 20.6 41.5 28 43.8C35.4 41.5 41 34.4 41 26.2V16.5L28 11Z"
+                                    fill="#FC8019" />
+                                <path d="M22.2 27.6L26.2 31.6L34.2 23.2" stroke="#FFFFFF" stroke-width="3"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+
+                        <div class="floating-score-card">
+                            <div class="score-ring" aria-hidden="true">
+                                <svg viewBox="0 0 72 72">
+                                    <circle cx="36" cy="36" r="30" stroke="#E9F7EE" stroke-width="6" fill="none" />
+                                    <circle cx="36" cy="36" r="30" stroke="#24963F" stroke-width="6" fill="none"
+                                        stroke-dasharray="188.5" stroke-dashoffset="15" stroke-linecap="round"
+                                        transform="rotate(-90 36 36)" />
+                                </svg>
+                                <span class="score-ring-label">A+</span>
+                            </div>
+                            <div class="score-card-meta">
+                                <span class="score-caption">Kitchen Hygiene Score</span>
+                                <strong class="score-big">92<span>/100</span></strong>
+                                <span class="score-status-text">Active Safety Compliance</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-date-card">
+                            <span class="date-icon" aria-hidden="true">
+                                <svg viewBox="0 0 20 20" fill="none">
+                                    <rect x="3" y="4" width="14" height="13" rx="3" stroke="#E23744"
+                                        stroke-width="1.6" />
+                                    <path d="M3 8.5H17" stroke="#E23744" stroke-width="1.6" />
+                                    <path d="M7 2.5V5.5M13 2.5V5.5" stroke="#FC8019" stroke-width="1.6"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </span>
+                            <div>
+                                <span class="date-label">Inspection Status</span>
+                                <strong class="date-value">Last Inspected: 15 Nov 2026</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+         SAFETY STATISTICS SECTION
+    ========================== -->
+        <section class="stats-section" aria-label="Platform Safety Statistics">
+            <div class="container">
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <span class="stat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M12 3L4 6.5V12.5C4 17.5 7.4 21.8 12 23C16.6 21.8 20 17.5 20 12.5V6.5L12 3Z"
+                                    stroke="#E23744" stroke-width="1.8" fill="#FDECEE" />
+                                <path d="M8.8 12.6L11 14.8L15.4 10.2" stroke="#24963F" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        <p class="stat-number">1,250+</p>
+                        <p class="stat-label">Verified Restaurants</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <span class="stat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <rect x="5" y="4" width="14" height="16" rx="2.5" stroke="#FC8019" stroke-width="1.8"
+                                    fill="#FFF1EA" />
+                                <path d="M9 9H15M9 13H15M9 17H12.5" stroke="#E23744" stroke-width="1.8"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </span>
+                        <p class="stat-number">8,500+</p>
+                        <p class="stat-label">Inspections Recorded</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <span class="stat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="9" stroke="#24963F" stroke-width="1.8" fill="#E9F7EE" />
+                                <path d="M12 7V12L15.5 14" stroke="#24963F" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        <p class="stat-number">92%</p>
+                        <p class="stat-label">Average Hygiene Score</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <span class="stat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M2 12C4.5 7.5 8 5.5 12 5.5C16 5.5 19.5 7.5 22 12C19.5 16.5 16 18.5 12 18.5C8 18.5 4.5 16.5 2 12Z"
+                                    stroke="#E23744" stroke-width="1.8" fill="#FFF1EA" />
+                                <circle cx="12" cy="12" r="3" fill="#FC8019" />
+                            </svg>
+                        </span>
+                        <p class="stat-number">100%</p>
+                        <p class="stat-label">Transparent Records</p>
+                    </article>
+                </div>
+                <p class="demo-note">Illustrative demo metrics shown for platform preview.</p>
+            </div>
+        </section>
+
+        <!-- =========================
+         EXPLORE RESTAURANTS SECTION
+    ========================== -->
+        <section id="explore" class="explore-section section-pad">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Verified Kitchen Directory</span>
+                    <h2 class="section-title">Check What's Behind Your Food</h2>
+                    <p class="section-subtitle">
+                        Discover restaurants based on their verified kitchen safety records.
+                    </p>
+                </div>
+
+                <form class="search-filter-panel" action="explore.html" method="get">
+                    <div class="search-bar-row">
+                        <div class="search-input-wrap">
+                            <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <circle cx="9" cy="9" r="6" stroke="#686B78" stroke-width="1.8" />
+                                <path d="M13.5 13.5L17 17" stroke="#E23744" stroke-width="1.8" stroke-linecap="round" />
+                            </svg>
+                            <label for="restaurant-search" class="sr-only">Search restaurants or locations</label>
+                            <input type="search" id="restaurant-search" name="q"
+                                placeholder="Search restaurants or locations...">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Search Kitchens</button>
+                    </div>
+
+                    <div class="filter-row" role="group" aria-label="Safety Filter Options">
+                        <div class="filter-field">
+                            <label for="filter-score">Hygiene Score</label>
+                            <select id="filter-score" name="hygiene_score">
+                                <option value="all">All Scores (0–100)</option>
+                                <option value="90">90+ (Excellent)</option>
+                                <option value="75">75–89 (Verified Safe)</option>
+                                <option value="50">50–74 (Needs Review)</option>
+                                <option value="low">Below 50 (High Risk)</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-field">
+                            <label for="filter-status">Inspection Status</label>
+                            <select id="filter-status" name="inspection_status">
+                                <option value="all">All Statuses</option>
+                                <option value="verified">Verified</option>
+                                <option value="due">Inspection Due</option>
+                                <option value="alert">Safety Alert</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-field">
+                            <label for="filter-date">Last Inspected</label>
+                            <select id="filter-date" name="last_inspected">
+                                <option value="all">Any Inspection Date</option>
+                                <option value="30d">Within Last 30 Days</option>
+                                <option value="90d">Within Last 90 Days</option>
+                                <option value="overdue">Over 6 Months Ago</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-field">
+                            <label for="filter-cert">Safety Certification</label>
+                            <select id="filter-cert" name="certification">
+                                <option value="all">All Certificates</option>
+                                <option value="valid">Valid Certificate</option>
+                                <option value="expired">Expired Certificate</option>
+                            </select>
+                        </div>
+                    </div>
+                </form>
+
+                <div class="restaurants-grid">
+
+                    <!-- Restaurant 1: Green Leaf Kitchen -->
+                    <article class="restaurant-card status-verified">
+                        <div class="card-media">
+                            <img class="food-art"
+                                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80"
+                                alt="Fresh healthy salad bowl at Green Leaf Kitchen" loading="lazy">
+                            <span class="status-badge badge-green">
+                                <span class="status-dot"></span> Verified
+                            </span>
+                            <span class="score-pill pill-green">96/100</span>
+                        </div>
+
+                        <div class="card-body">
+                            <div class="card-head">
+                                <h3 class="restaurant-name">Green Leaf Kitchen</h3>
+                                <p class="cuisine-type">Fresh Bowls &amp; Organic Salads</p>
+                            </div>
+
+                            <div class="hygiene-meter" aria-label="Hygiene score 96 out of 100">
+                                <div class="meter-row">
+                                    <span>Hygiene Score</span>
+                                    <strong class="text-green">96 / 100</strong>
+                                </div>
+                                <div class="meter-track">
+                                    <div class="meter-fill fill-green" style="width: 96%;"></div>
+                                </div>
+                            </div>
+
+                            <dl class="record-details">
+                                <div class="record-row">
+                                    <dt>Last Inspection</dt>
+                                    <dd>25 Nov 2026</dd>
+                                </div>
+                                <div class="record-row">
+                                    <dt>Certificate</dt>
+                                    <dd><span class="cert-tag cert-valid">Valid</span></dd>
+                                </div>
+                            </dl>
+
+                            <div style="display: flex; gap: var(--space-2); margin-top: auto;">
+                                <a href="order.html?id=green-leaf-kitchen" class="btn btn-primary" style="flex: 1; padding: 10px 12px; font-size: 0.86rem;">Order Food</a>
+                                <a href="restaurant.html?id=green-leaf-kitchen" class="btn btn-card" style="flex: 1; padding: 10px 12px; font-size: 0.86rem;">Safety Report</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Restaurant 2: Urban Spice House -->
+                    <article class="restaurant-card status-verified">
+                        <div class="card-media">
+                            <img class="food-art"
+                                src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80"
+                                alt="Spiced curry dish and herbs at Urban Spice House" loading="lazy">
+                            <span class="status-badge badge-green">
+                                <span class="status-dot"></span> Verified
+                            </span>
+                            <span class="score-pill pill-green">84/100</span>
+                        </div>
+
+                        <div class="card-body">
+                            <div class="card-head">
+                                <h3 class="restaurant-name">Urban Spice House</h3>
+                                <p class="cuisine-type">Modern Indian &amp; Tandoor</p>
+                            </div>
+
+                            <div class="hygiene-meter" aria-label="Hygiene score 84 out of 100">
+                                <div class="meter-row">
+                                    <span>Hygiene Score</span>
+                                    <strong class="text-green">84 / 100</strong>
+                                </div>
+                                <div class="meter-track">
+                                    <div class="meter-fill fill-green" style="width: 84%;"></div>
+                                </div>
+                            </div>
+
+                            <dl class="record-details">
+                                <div class="record-row">
+                                    <dt>Last Inspection</dt>
+                                    <dd>18 Nov 2026</dd>
+                                </div>
+                                <div class="record-row">
+                                    <dt>Certificate</dt>
+                                    <dd><span class="cert-tag cert-valid">Valid</span></dd>
+                                </div>
+                            </dl>
+
+                            <div style="display: flex; gap: var(--space-2); margin-top: auto;">
+                                <a href="order.html?id=urban-spice-house" class="btn btn-primary" style="flex: 1; padding: 10px 12px; font-size: 0.86rem;">Order Food</a>
+                                <a href="restaurant.html?id=urban-spice-house" class="btn btn-card" style="flex: 1; padding: 10px 12px; font-size: 0.86rem;">Safety Report</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Restaurant 3: Street Bowl Express -->
+                    <article class="restaurant-card status-warning">
+                        <div class="card-media">
+                            <img class="food-art"
+                                src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80"
+                                alt="Noodle street bowl at Street Bowl Express" loading="lazy">
+                            <span class="status-badge badge-orange">
+                                <span class="status-dot"></span> Inspection Due
+                            </span>
+                            <span class="score-pill pill-orange">61/100</span>
+                        </div>
+
+                        <div class="card-body">
+                            <div class="card-head">
+                                <h3 class="restaurant-name">Street Bowl Express</h3>
+                                <p class="cuisine-type">Asian Wok &amp; Noodle Bowls</p>
+                            </div>
+
+                            <div class="hygiene-meter" aria-label="Hygiene score 61 out of 100">
+                                <div class="meter-row">
+                                    <span>Hygiene Score</span>
+                                    <strong class="text-orange">61 / 100</strong>
+                                </div>
+                                <div class="meter-track">
+                                    <div class="meter-fill fill-orange" style="width: 61%;"></div>
+                                </div>
+                            </div>
+
+                            <dl class="record-details">
+                                <div class="record-row">
+                                    <dt>Last Inspection</dt>
+                                    <dd>10 Mar 2026</dd>
+                                </div>
+                                <div class="record-row">
+                                    <dt>Certificate</dt>
+                                    <dd><span class="cert-tag cert-expired">Expired</span></dd>
+                                </div>
+                            </dl>
+
+                            <div style="display: flex; gap: var(--space-2); margin-top: auto;">
+                                <a href="order.html?id=street-bowl-express" class="btn btn-primary" style="flex: 1; padding: 10px 12px; font-size: 0.86rem;">Order Food</a>
+                                <a href="restaurant.html?id=street-bowl-express" class="btn btn-card btn-card-warning" style="flex: 1; padding: 10px 12px; font-size: 0.86rem;">Safety Report</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Restaurant 4: Royal Taste Corner -->
+                    <article class="restaurant-card status-danger">
+                        <div class="card-media">
+                            <img class="food-art"
+                                src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80"
+                                alt="Plated grill dish at Royal Taste Corner" loading="lazy">
+                            <span class="status-badge badge-red">
+                                <span class="status-dot"></span> Safety Alert
+                            </span>
+                            <span class="score-pill pill-red">38/100</span>
+                        </div>
+
+                        <div class="card-body">
+                            <div class="card-head">
+                                <h3 class="restaurant-name">Royal Taste Corner</h3>
+                                <p class="cuisine-type">Traditional Grill &amp; Kebabs</p>
+                            </div>
+
+                            <div class="hygiene-meter" aria-label="Hygiene score 38 out of 100">
+                                <div class="meter-row">
+                                    <span>Hygiene Score</span>
+                                    <strong class="text-red">38 / 100</strong>
+                                </div>
+                                <div class="meter-track">
+                                    <div class="meter-fill fill-red" style="width: 38%;"></div>
+                                </div>
+                            </div>
+
+                            <dl class="record-details">
+                                <div class="record-row">
+                                    <dt>Last Inspection</dt>
+                                    <dd>12 Jan 2026</dd>
+                                </div>
+                                <div class="record-row">
+                                    <dt>Certificate</dt>
+                                    <dd><span class="cert-tag cert-expired">Expired</span></dd>
+                                </div>
+                            </dl>
+
+                            <div style="display: flex; gap: var(--space-2); margin-top: auto;">
+                                <a href="order.html?id=royal-taste-corner" class="btn btn-primary" style="flex: 1; padding: 10px 12px; font-size: 0.86rem;">Order Food</a>
+                                <a href="restaurant.html?id=royal-taste-corner" class="btn btn-card btn-card-danger" style="flex: 1; padding: 10px 12px; font-size: 0.86rem;">Safety Report</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+                <p class="demo-note">Sample restaurant records and scores are illustrative demo data.</p>
+            </div>
+        </section>
+
+        <!-- =========================
+         WHY SAFEBITE SECTION
+    ========================== -->
+        <section class="comparison-section section-pad">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Why Verification Matters</span>
+                    <h2 class="section-title">Food Ratings Aren't Food Safety</h2>
+                    <p class="section-subtitle">
+                        A 5-star taste review tells you how a dish looked and tasted—not whether the kitchen passed
+                        health inspection.
+                    </p>
+                </div>
+
+                <div class="comparison-grid">
+                    <article class="compare-card compare-traditional">
+                        <div class="compare-header">
+                            <span class="compare-tag tag-muted">Conventional Delivery Apps</span>
+                            <h3>Traditional Food Ratings</h3>
+                        </div>
+                        <ul class="compare-list">
+                            <li>
+                                <span class="cmp-icon cmp-icon-x" aria-hidden="true">
+                                    <svg viewBox="0 0 20 20" fill="none">
+                                        <circle cx="10" cy="10" r="9" fill="#FDECEE" />
+                                        <path d="M7 7L13 13M13 7L7 13" stroke="#E23744" stroke-width="1.8"
+                                            stroke-linecap="round" />
+                                    </svg>
+                                </span>
+                                <span>Based on taste and customer experience.</span>
+                            </li>
+                            <li>
+                                <span class="cmp-icon cmp-icon-x" aria-hidden="true">
+                                    <svg viewBox="0 0 20 20" fill="none">
+                                        <circle cx="10" cy="10" r="9" fill="#FDECEE" />
+                                        <path d="M7 7L13 13M13 7L7 13" stroke="#E23744" stroke-width="1.8"
+                                            stroke-linecap="round" />
+                                    </svg>
+                                </span>
+                                <span>Do not necessarily verify kitchen hygiene.</span>
+                            </li>
+                            <li>
+                                <span class="cmp-icon cmp-icon-x" aria-hidden="true">
+                                    <svg viewBox="0 0 20 20" fill="none">
+                                        <circle cx="10" cy="10" r="9" fill="#FDECEE" />
+                                        <path d="M7 7L13 13M13 7L7 13" stroke="#E23744" stroke-width="1.8"
+                                            stroke-linecap="round" />
+                                    </svg>
+                                </span>
+                                <span>No clear inspection validity.</span>
+                            </li>
+                            <li>
+                                <span class="cmp-icon cmp-icon-x" aria-hidden="true">
+                                    <svg viewBox="0 0 20 20" fill="none">
+                                        <circle cx="10" cy="10" r="9" fill="#FDECEE" />
+                                        <path d="M7 7L13 13M13 7L7 13" stroke="#E23744" stroke-width="1.8"
+                                            stroke-linecap="round" />
+                                    </svg>
+                                </span>
+                                <span>Limited safety transparency.</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="compare-card compare-safebite">
+                        <div class="compare-header">
+                            <span class="compare-tag tag-verified">Verified Kitchen Standard</span>
+                            <h3>SafeBite</h3>
+                        </div>
+                        <ul class="compare-list">
+                            <li>
+                                <span class="cmp-icon cmp-icon-check" aria-hidden="true">
+                                    <svg viewBox="0 0 20 20" fill="none">
+                                        <circle cx="10" cy="10" r="9" fill="#E9F7EE" />
+                                        <path d="M6.2 10.2L8.8 12.8L13.8 7.5" stroke="#24963F" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                                <span>Verified kitchen inspection records.</span>
+                            </li>
+                            <li>
+                                <span class="cmp-icon cmp-icon-check" aria-hidden="true">
+                                    <svg viewBox="0 0 20 20" fill="none">
+                                        <circle cx="10" cy="10" r="9" fill="#E9F7EE" />
+                                        <path d="M6.2 10.2L8.8 12.8L13.8 7.5" stroke="#24963F" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                                <span>Transparent hygiene scores.</span>
+                            </li>
+                            <li>
+                                <span class="cmp-icon cmp-icon-check" aria-hidden="true">
+                                    <svg viewBox="0 0 20 20" fill="none">
+                                        <circle cx="10" cy="10" r="9" fill="#E9F7EE" />
+                                        <path d="M6.2 10.2L8.8 12.8L13.8 7.5" stroke="#24963F" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                                <span>Inspection dates visible.</span>
+                            </li>
+                            <li>
+                                <span class="cmp-icon cmp-icon-check" aria-hidden="true">
+                                    <svg viewBox="0 0 20 20" fill="none">
+                                        <circle cx="10" cy="10" r="9" fill="#E9F7EE" />
+                                        <path d="M6.2 10.2L8.8 12.8L13.8 7.5" stroke="#24963F" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                                <span>Expired records clearly highlighted.</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+         HOW IT WORKS SECTION
+    ========================== -->
+        <section id="how-it-works" class="steps-section section-pad">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Simple 4-Step Verification</span>
+                    <h2 class="section-title">How SafeBite Works</h2>
+                    <p class="section-subtitle">
+                        Verify any restaurant's kitchen hygiene status in seconds before you place an order.
+                    </p>
+                </div>
+
+                <div class="steps-grid">
+                    <article class="step-card">
+                        <div class="step-top">
+                            <span class="step-number">01</span>
+                            <span class="step-icon" aria-hidden="true">
+                                <svg viewBox="0 0 28 28" fill="none">
+                                    <circle cx="12.5" cy="12.5" r="7.5" stroke="#E23744" stroke-width="2.2" />
+                                    <path d="M18 18L24 24" stroke="#FC8019" stroke-width="2.4" stroke-linecap="round" />
+                                </svg>
+                            </span>
+                        </div>
+                        <h3>Find a Restaurant</h3>
+                        <p>Search for your favourite restaurant.</p>
+                    </article>
+
+                    <article class="step-card">
+                        <div class="step-top">
+                            <span class="step-number">02</span>
+                            <span class="step-icon" aria-hidden="true">
+                                <svg viewBox="0 0 28 28" fill="none">
+                                    <path
+                                        d="M14 4L5 7.8V14.2C5 19.6 8.8 24.3 14 25.8C19.2 24.3 23 19.6 23 14.2V7.8L14 4Z"
+                                        stroke="#E23744" stroke-width="2.2" />
+                                    <path d="M10.2 14.4L12.8 17L18 11.5" stroke="#24963F" stroke-width="2.2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                        </div>
+                        <h3>Check Its Safety Score</h3>
+                        <p>See its hygiene score and inspection status.</p>
+                    </article>
+
+                    <article class="step-card">
+                        <div class="step-top">
+                            <span class="step-number">03</span>
+                            <span class="step-icon" aria-hidden="true">
+                                <svg viewBox="0 0 28 28" fill="none">
+                                    <rect x="6" y="4" width="16" height="20" rx="3" stroke="#E23744"
+                                        stroke-width="2.2" />
+                                    <path d="M10 10H18M10 14.5H18M10 19H14.5" stroke="#FC8019" stroke-width="2.2"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </span>
+                        </div>
+                        <h3>Review Inspection Records</h3>
+                        <p>Check certificates, inspection dates and violations.</p>
+                    </article>
+
+                    <article class="step-card">
+                        <div class="step-top">
+                            <span class="step-number">04</span>
+                            <span class="step-icon" aria-hidden="true">
+                                <svg viewBox="0 0 28 28" fill="none">
+                                    <circle cx="14" cy="14" r="10" stroke="#24963F" stroke-width="2.2" />
+                                    <path d="M9.5 14.2L12.6 17.3L18.8 11" stroke="#24963F" stroke-width="2.4"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                        </div>
+                        <h3>Order With Awareness</h3>
+                        <p>Make an informed decision before ordering.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+         EXPIRED INSPECTION ALERT SECTION
+    ========================== -->
+        <section id="inspection-alert" class="alert-section section-pad">
+            <div class="container">
+                <div class="alert-showcase">
+                    <div class="alert-copy">
+                        <span class="alert-pill">
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M10 2.5L18.2 16.8H1.8L10 2.5Z" fill="#FC8019" />
+                                <path d="M10 8V12" stroke="#1C1C1C" stroke-width="1.8" stroke-linecap="round" />
+                                <circle cx="10" cy="14.5" r="1" fill="#1C1C1C" />
+                            </svg>
+                            Inspection Validity Monitoring
+                        </span>
+
+                        <h2>An Old Inspection Doesn't Mean a Safe Kitchen Today.</h2>
+                        <p>
+                            Kitchen safety records need regular updates. We make outdated inspections visible so
+                            customers know when a restaurant's safety status needs re-verification.
+                        </p>
+
+                        <a href="safety-alerts.html" class="btn btn-alert">
+                            Understand Safety Alerts
+                            <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </div>
+
+                    <aside class="alert-demo-card" aria-label="Example outdated inspection alert card">
+                        <div class="alert-card-top">
+                            <div class="alert-card-heading">
+                                <span class="alert-flag-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <circle cx="12" cy="12" r="10" fill="#FDECEE" />
+                                        <path d="M12 7.5V13" stroke="#E23744" stroke-width="2.2"
+                                            stroke-linecap="round" />
+                                        <circle cx="12" cy="16.5" r="1.2" fill="#E23744" />
+                                    </svg>
+                                </span>
+                                <div>
+                                    <span class="alert-card-kicker">Safety Alert Example</span>
+                                    <h3>Street Bowl Express</h3>
+                                </div>
+                            </div>
+                            <span class="status-badge badge-red">Re-verification Needed</span>
+                        </div>
+
+                        <div class="alert-timeline-bar" aria-hidden="true">
+                            <div class="timeline-progress"></div>
+                        </div>
+
+                        <dl class="alert-details-grid">
+                            <div class="alert-detail-item">
+                                <dt>Last Inspection</dt>
+                                <dd>10 March 2026</dd>
+                            </div>
+                            <div class="alert-detail-item">
+                                <dt>Record Status</dt>
+                                <dd><span class="inline-tag tag-orange">Outdated</span></dd>
+                            </div>
+                            <div class="alert-detail-item">
+                                <dt>Certificate</dt>
+                                <dd><span class="inline-tag tag-red">Expired</span></dd>
+                            </div>
+                            <div class="alert-detail-item">
+                                <dt>Next Inspection</dt>
+                                <dd><span class="inline-tag tag-orange">Due</span></dd>
+                            </div>
+                        </dl>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+         CALL-TO-ACTION SECTION
+    ========================== -->
+        <section class="cta-section section-pad">
+            <div class="container">
+                <div class="cta-banner">
+                    <div class="cta-shield-bg" aria-hidden="true">
+                        <svg viewBox="0 0 180 180" fill="none">
+                            <path
+                                d="M90 12L24 39.6V86.4C24 127.8 52.2 163.8 90 174C127.8 163.8 156 127.8 156 86.4V39.6L90 12Z"
+                                stroke="#FFFFFF" stroke-width="4" opacity="0.22" />
+                            <path d="M62 92L82 112L120 72" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"
+                                stroke-linejoin="round" opacity="0.22" />
+                        </svg>
+                    </div>
+                    <h2>Your Next Meal Deserves More Than Just 5 Stars.</h2>
+                    <p>Check the kitchen. Know the hygiene. Choose with confidence.</p>
+                    <div class="cta-buttons">
+                        <a href="explore.html" class="btn btn-cta-light btn-lg">Explore Restaurants</a>
+                        <a href="how-it-works.html" class="btn btn-cta-outline btn-lg">Learn About Food Safety</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+       FOOTER
+  ========================== -->
+    <footer id="about" class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand-col">
+                    <a href="index.html" class="brand footer-brand" aria-label="SafeBite Home">
+                        <span class="brand-icon" aria-hidden="true">
+                            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M18 3L5.5 8.2V17.4C5.5 25.1 10.8 31.8 18 33.8C25.2 31.8 30.5 25.1 30.5 17.4V8.2L18 3Z"
+                                    fill="#E23744" />
+                                <path
+                                    d="M18 5.6L8 9.8V17.4C8 23.8 12.2 29.4 18 31.2C23.8 29.4 28 23.8 28 17.4V9.8L18 5.6Z"
+                                    fill="#FC8019" fill-opacity="0.38" />
+                                <path d="M13 18.2L16.4 21.6L23.5 14.2" stroke="#FFFFFF" stroke-width="2.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        <span class="brand-name footer-brand-name">SafeBite</span>
+                    </a>
+                    <p class="footer-desc">
+                        A food safety transparency platform helping diners verify restaurant kitchen hygiene scores,
+                        official inspection records, and certificate validity before ordering.
+                    </p>
+                    <p class="footer-tagline">Because food safety matters beyond the plate.</p>
+                </div>
+
+                <div class="footer-links-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="explore.html">Explore Restaurants</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h3>Support &amp; Legal</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms and Conditions</a></li>
+                        <li><a href="safety-alerts.html">Safety Alerts Guide</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social-col">
+                    <h3>Connect</h3>
+                    <p class="social-copy">Follow public kitchen safety updates and food hygiene awareness tips.</p>
+                    <div class="social-links" aria-label="Social Media Links">
+                        <a href="about.html#community" aria-label="SafeBite on LinkedIn" class="social-btn">
+                            <svg viewBox="0 0 20 20" fill="none">
+                                <rect x="2.5" y="2.5" width="15" height="15" rx="3.5" stroke="currentColor"
+                                    stroke-width="1.6" />
+                                <path
+                                    d="M6.5 9V14M6.5 6.3V6.5M10 14V9M10 10.6C10 9.4 11 8.8 12.1 8.8C13.2 8.8 13.8 9.6 13.8 10.9V14"
+                                    stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                            </svg>
+                        </a>
+                        <a href="about.html#community" aria-label="SafeBite on X" class="social-btn">
+                            <svg viewBox="0 0 20 20" fill="none">
+                                <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.7"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </a>
+                        <a href="about.html#community" aria-label="SafeBite on Instagram" class="social-btn">
+                            <svg viewBox="0 0 20 20" fill="none">
+                                <rect x="3" y="3" width="14" height="14" rx="4" stroke="currentColor"
+                                    stroke-width="1.6" />
+                                <circle cx="10" cy="10" r="3.2" stroke="currentColor" stroke-width="1.6" />
+                                <circle cx="14.2" cy="5.8" r="0.9" fill="currentColor" />
+                            </svg>
+                        </a>
+                        <a href="about.html#community" aria-label="SafeBite on Facebook" class="social-btn">
+                            <svg viewBox="0 0 20 20" fill="none">
+                                <path
+                                    d="M11.5 17V10.8H13.8L14.2 8.2H11.5V6.6C11.5 5.8 11.8 5.2 12.9 5.2H14.3V2.9C13.6 2.8 12.9 2.8 12.2 2.8C10 2.8 8.6 4.1 8.6 6.4V8.2H6.3V10.8H8.6V17H11.5Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SafeBite. Food Safety Verification Platform.</p>
+                <p class="footer-bottom-note">Demo data shown for illustrative purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
