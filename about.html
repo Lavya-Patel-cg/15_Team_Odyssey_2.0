@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About SafeBite — our mission to make kitchen hygiene and food safety transparent before you order.">
+    <title>About Us — SafeBite</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand" aria-label="SafeBite Home">
+                <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 3L5.5 8.2V17.4C5.5 25.1 10.8 31.8 18 33.8C25.2 31.8 30.5 25.1 30.5 17.4V8.2L18 3Z" fill="#E23744" /><path d="M18 5.6L8 9.8V17.4C8 23.8 12.2 29.4 18 31.2C23.8 29.4 28 23.8 28 17.4V9.8L18 5.6Z" fill="#FC8019" fill-opacity="0.38" /><path d="M13 18.2L16.4 21.6L23.5 14.2" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+                <span class="brand-name">SafeBite</span>
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span></span><span></span><span></span></label>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore Restaurants</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="login.html" class="btn btn-outline-sm">Login</a>
+                    <a href="signup.html" class="btn btn-primary-sm">Get Started</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container anim-enter">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span>About Us</span>
+                </nav>
+                <span class="section-kicker">Our Mission</span>
+                <h1 class="page-title">Because Food Safety Matters Beyond the Plate</h1>
+                <p class="page-lead">
+                    SafeBite was built to bridge the gap between delicious food delivery ratings and real kitchen hygiene accountability. Every diner deserves to know how their meal was prepared before clicking Order.
+                </p>
+            </div>
+        </section>
+
+        <section class="section-pad">
+            <div class="container">
+                <div class="grid-3">
+                    <article class="surface-card" data-reveal>
+                        <span class="section-kicker">01 • Visibility</span>
+                        <h3 style="margin-bottom: var(--space-2);">Open Hygiene Data</h3>
+                        <p style="color: var(--text-muted);">We translate complex inspection checklists and FSSAI filings into clear 0–100 scores anyone can read in seconds.</p>
+                    </article>
+                    <article class="surface-card" data-reveal data-delay="80">
+                        <span class="section-kicker">02 • Freshness</span>
+                        <h3 style="margin-bottom: var(--space-2);">90-Day Expiry Tracking</h3>
+                        <p style="color: var(--text-muted);">Kitchen standards change fast. Our automated expiry clock flags any audit older than 90 days so stale scores never mislead diners.</p>
+                    </article>
+                    <article class="surface-card" data-reveal data-delay="160">
+                        <span class="section-kicker">03 • Action</span>
+                        <h3 style="margin-bottom: var(--space-2);">Community Reporting</h3>
+                        <p style="color: var(--text-muted);">Diners can flag suspected hygiene issues in 30 seconds, helping prioritize follow-up inspections where they matter most.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="community" class="section-pad" style="background-color: var(--card); border-top: 1px solid var(--border);">
+            <div class="container">
+                <div class="grid-2" style="align-items: center;">
+                    <div data-reveal>
+                        <img class="feature-photo" src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=80" alt="Chef preparing food in a clean commercial kitchen" loading="lazy" style="margin-bottom: var(--space-5);">
+                        <span class="section-kicker">Community &amp; Updates</span>
+                        <h2 class="section-title" style="text-align: left;">Stay Informed on Local Kitchen Safety</h2>
+                        <p class="section-subtitle" style="text-align: left; margin-bottom: var(--space-6);">
+                            Join diners receiving monthly food safety digests, newly verified kitchen lists, and recall alerts.
+                        </p>
+                        <div style="display: flex; gap: var(--space-3); flex-wrap: wrap;">
+                            <a href="contact.html" class="btn btn-primary">Contact Our Team</a>
+                            <a href="explore.html" class="btn btn-outline">Browse Directory</a>
+                        </div>
+                    </div>
+
+                    <div class="surface-card" style="background-color: var(--bg-elevated);" data-reveal data-delay="100">
+                        <h3 style="font-size: 1.3rem; margin-bottom: var(--space-2);">Subscribe to Safety Digest</h3>
+                        <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: var(--space-5);">
+                            No spam — only verified local kitchen updates and hygiene alerts.
+                        </p>
+                        <form id="communitySubscribeForm" class="form-stack" novalidate>
+                            <div class="form-field">
+                                <label for="communityEmail">Email Address</label>
+                                <input type="email" id="communityEmail" class="form-control" placeholder="you@example.com" required>
+                                <span class="field-error">Enter a valid email address.</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Subscribe for Updates</button>
+                            <div id="communitySuccess" class="form-alert form-alert-success">
+                                You are subscribed to SafeBite food safety updates!
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand-col">
+                    <a href="index.html" class="brand footer-brand" aria-label="SafeBite Home"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18 3L5.5 8.2V17.4C5.5 25.1 10.8 31.8 18 33.8C25.2 31.8 30.5 25.1 30.5 17.4V8.2L18 3Z" fill="#E23744" /><path d="M18 5.6L8 9.8V17.4C8 23.8 12.2 29.4 18 31.2C23.8 29.4 28 23.8 28 17.4V9.8L18 5.6Z" fill="#FC8019" fill-opacity="0.38" /><path d="M13 18.2L16.4 21.6L23.5 14.2" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></svg></span><span class="brand-name footer-brand-name">SafeBite</span></a>
+                    <p class="footer-desc">A food safety transparency platform helping diners verify restaurant kitchen hygiene scores, official inspection records, and certificate validity before ordering.</p>
+                    <p class="footer-tagline">Because food safety matters beyond the plate.</p>
+                </div>
+                <div class="footer-links-col"><h3>Quick Links</h3><ul><li><a href="explore.html">Explore Restaurants</a></li><li><a href="about.html">About Us</a></li><li><a href="how-it-works.html">How It Works</a></li></ul></div>
+                <div class="footer-links-col"><h3>Support &amp; Legal</h3><ul><li><a href="contact.html">Contact Us</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms and Conditions</a></li><li><a href="safety-alerts.html">Safety Alerts Guide</a></li></ul></div>
+                <div class="footer-social-col"><h3>Connect</h3><p class="social-copy">Follow public kitchen safety updates and food hygiene awareness tips.</p><div class="social-links" aria-label="Social Media Links"><a href="about.html#community" aria-label="SafeBite on LinkedIn" class="social-btn"><svg viewBox="0 0 20 20" fill="none"><rect x="2.5" y="2.5" width="15" height="15" rx="3.5" stroke="currentColor" stroke-width="1.6" /><path d="M6.5 9V14M6.5 6.3V6.5M10 14V9M10 10.6C10 9.4 11 8.8 12.1 8.8C13.2 8.8 13.8 9.6 13.8 10.9V14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg></a><a href="about.html#community" aria-label="SafeBite on X" class="social-btn"><svg viewBox="0 0 20 20" fill="none"><path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /></svg></a><a href="about.html#community" aria-label="SafeBite on Instagram" class="social-btn"><svg viewBox="0 0 20 20" fill="none"><rect x="3" y="3" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.6" /><circle cx="10" cy="10" r="3.2" stroke="currentColor" stroke-width="1.6" /><circle cx="14.2" cy="5.8" r="0.9" fill="currentColor" /></svg></a><a href="about.html#community" aria-label="SafeBite on Facebook" class="social-btn"><svg viewBox="0 0 20 20" fill="none"><path d="M11.5 17V10.8H13.8L14.2 8.2H11.5V6.6C11.5 5.8 11.8 5.2 12.9 5.2H14.3V2.9C13.6 2.8 12.9 2.8 12.2 2.8C10 2.8 8.6 4.1 8.6 6.4V8.2H6.3V10.8H8.6V17H11.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" /></svg></a></div></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 SafeBite. Food Safety Verification Platform.</p><p class="footer-bottom-note">Demo data shown for illustrative purposes only.</p></div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
